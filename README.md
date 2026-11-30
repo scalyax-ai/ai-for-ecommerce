@@ -2,6 +2,7 @@
 
 Free, ready-to-use AI resources for ecommerce operators: Meta ads, creative, media buying and Shopify.
 
+- [One Product URL to Five Meta Ads: The Claude Workflow](./one-product-url-to-five-meta-ads-the-claude-workflow.md)
 - [Claude Meta Ads Engine: 1 Router + 8 Ready-to-Save Agents](./claude-meta-ads-engine-1-router-8-ready-to-save-agents.md)
 - [12 Grok Bots for Meta Ads: Prompts and Setup Guide](./12-grok-bots-for-meta-ads-prompts-and-setup-guide.md)
 - [Shopify Store Security Checklist](./shopify-store-security-checklist.md)
