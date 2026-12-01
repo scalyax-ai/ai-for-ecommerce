@@ -2,6 +2,7 @@
 
 Free, ready-to-use AI resources for ecommerce operators: Meta ads, creative, media buying and Shopify.
 
+- [Muse for Meta Ads: Connection Prompt and Ecommerce Setup](./muse-for-meta-ads-connection-prompt-and-ecommerce-setup.md)
 - [The Claymation Ecommerce Ad Workflow](./the-claymation-ecommerce-ad-workflow.md)
 - [GPT-6 Astra + GPT-Image-2.5: The Ecommerce Static Ad Workflow](./gpt-6-astra-gpt-image-2-5-the-ecommerce-static-ad-workflow.md)
 - [One Product URL to Five Meta Ads: The Claude Workflow](./one-product-url-to-five-meta-ads-the-claude-workflow.md)
