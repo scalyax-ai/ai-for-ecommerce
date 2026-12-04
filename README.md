@@ -2,6 +2,7 @@
 
 Free, ready-to-use AI resources for ecommerce operators: Meta ads, creative, media buying and Shopify.
 
+- [One URL to 10 Meta Ad Concepts: The Claude Code Strategy Skill](./one-url-to-10-meta-ad-concepts-the-claude-code-strategy-skill.md)
 - [Claude Code Static Ad Workflow for Ecommerce](./claude-code-static-ad-workflow-for-ecommerce.md)
 - [The Free Meta Ads Setup for Claude: Audit, Competitor Spy, Winning Angles](./the-free-meta-ads-setup-for-claude-audit-competitor-spy-winning-angles.md)
 - [Muse for Meta Ads: Connection Prompt and Ecommerce Setup](./muse-for-meta-ads-connection-prompt-and-ecommerce-setup.md)
