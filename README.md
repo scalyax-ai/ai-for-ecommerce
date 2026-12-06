@@ -2,6 +2,7 @@
 
 Free, ready-to-use AI resources for ecommerce operators: Meta ads, creative, media buying and Shopify.
 
+- [Ad Creative Agent: The Free Claude Setup for Ecommerce Meta Ads](./ad-creative-agent-the-free-claude-setup-for-ecommerce-meta-ads.md)
 - [Muse for Meta Ads: One Goal Brief, Seven Prompts, One Setup Guide](./muse-for-meta-ads-one-goal-brief-seven-prompts-one-setup-guide.md)
 - [The Claymation Ad Skill: One Prompt to an 11-Scene Production Pack](./the-claymation-ad-skill-one-prompt-to-an-11-scene-production-pack.md)
 - [One URL to 10 Meta Ad Concepts: The Claude Code Strategy Skill](./one-url-to-10-meta-ad-concepts-the-claude-code-strategy-skill.md)
