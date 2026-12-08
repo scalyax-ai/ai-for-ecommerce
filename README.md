@@ -2,6 +2,7 @@
 
 Free, ready-to-use AI resources for ecommerce operators: Meta ads, creative, media buying and Shopify.
 
+- [The Ecommerce AI Ad Workflow: Claude + GPT Image 2 + Seedance 2.0 + Meta Ads MCP](./the-ecommerce-ai-ad-workflow-claude-gpt-image-2-seedance-2-0-meta-ads-.md)
 - [The Visual Meta Ads Audit Guide: 8 Workflows With Exact Prompts](./the-visual-meta-ads-audit-guide-8-workflows-with-exact-prompts.md)
 - [BUYERS: Build a 1,000 AI Buyer Panel for Meta Ads](./buyers-build-a-1-000-ai-buyer-panel-for-meta-ads.md)
 - [The One-Chat Ecommerce Ad Agency: 4 Prompts, 6 Jobs, 20 Ads](./the-one-chat-ecommerce-ad-agency-4-prompts-6-jobs-20-ads.md)
