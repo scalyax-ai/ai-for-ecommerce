@@ -2,6 +2,7 @@
 
 Free, ready-to-use AI resources for ecommerce operators: Meta ads, creative, media buying and Shopify.
 
+- [The 40-Format Ecommerce Static Ad Pack](./the-40-format-ecommerce-static-ad-pack.md)
 - [The Claude Drama Ad Playbook for Ecommerce](./the-claude-drama-ad-playbook-for-ecommerce.md)
 - [The Ecommerce AI Ad Workflow: Claude + GPT Image 2 + Seedance 2.0 + Meta Ads MCP](./the-ecommerce-ai-ad-workflow-claude-gpt-image-2-seedance-2-0-meta-ads-.md)
 - [The Visual Meta Ads Audit Guide: 8 Workflows With Exact Prompts](./the-visual-meta-ads-audit-guide-8-workflows-with-exact-prompts.md)
