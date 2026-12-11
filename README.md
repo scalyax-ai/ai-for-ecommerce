@@ -2,6 +2,7 @@
 
 Free, ready-to-use AI resources for ecommerce operators: Meta ads, creative, media buying and Shopify.
 
+- [Build Your Meta Ads HQ in Claude: 8 Views, One Workspace](./build-your-meta-ads-hq-in-claude-8-views-one-workspace.md)
 - [AI for Paid Traffic: 40 Claude Skills Across 8 Stages](./ai-for-paid-traffic-40-claude-skills-across-8-stages.md)
 - [The Astra Hook-First Prompting Guide for Ecommerce Meta Ads](./the-astra-hook-first-prompting-guide-for-ecommerce-meta-ads.md)
 - [LOOP: Claude + Meta Ads MCP Setup and 12-Ad Creative System](./loop-claude-meta-ads-mcp-setup-and-12-ad-creative-system.md)
