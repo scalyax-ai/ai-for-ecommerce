@@ -2,6 +2,7 @@
 
 Free, ready-to-use AI resources for ecommerce operators: Meta ads, creative, media buying and Shopify.
 
+- [The Complete Guide to Using Claude for Paid Marketing: 2026 Edition](./the-complete-guide-to-using-claude-for-paid-marketing-2026-edition.md)
 - [Winner Ad Brain: The Ecommerce Meta Ads Playbook](./winner-ad-brain-the-ecommerce-meta-ads-playbook.md)
 - [Build Your Meta Ads HQ in Claude: 8 Views, One Workspace](./build-your-meta-ads-hq-in-claude-8-views-one-workspace.md)
 - [AI for Paid Traffic: 40 Claude Skills Across 8 Stages](./ai-for-paid-traffic-40-claude-skills-across-8-stages.md)
