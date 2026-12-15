@@ -2,6 +2,7 @@
 
 Free, ready-to-use AI resources for ecommerce operators: Meta ads, creative, media buying and Shopify.
 
+- [The Claude Ad Creative Strategist: Free Setup, Prompts, Hooks and Testing Playbook](./the-claude-ad-creative-strategist-free-setup-prompts-hooks-and-testing.md)
 - [Creative Brain: 8 Claude Skills for Ecommerce Ads](./creative-brain-8-claude-skills-for-ecommerce-ads.md)
 - [The Complete Guide to Using Claude for Paid Marketing: 2026 Edition](./the-complete-guide-to-using-claude-for-paid-marketing-2026-edition.md)
 - [Winner Ad Brain: The Ecommerce Meta Ads Playbook](./winner-ad-brain-the-ecommerce-meta-ads-playbook.md)
