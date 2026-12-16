@@ -2,6 +2,7 @@
 
 Free, ready-to-use AI resources for ecommerce operators: Meta ads, creative, media buying and Shopify.
 
+- [One Product Photo, 10 Static Ad Formats: The Ecommerce Playbook](./one-product-photo-10-static-ad-formats-the-ecommerce-playbook.md)
 - [GLOSS: The Beauty Video Ad Workflow and Prompt Pack](./gloss-the-beauty-video-ad-workflow-and-prompt-pack.md)
 - [Black Friday Meta Campaign Setup: One CBO, Three Ad Sets](./black-friday-meta-campaign-setup-one-cbo-three-ad-sets.md)
 - [The Claude Ad Creative Strategist: Free Setup, Prompts, Hooks and Testing Playbook](./the-claude-ad-creative-strategist-free-setup-prompts-hooks-and-testing.md)
