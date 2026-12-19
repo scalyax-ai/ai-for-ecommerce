@@ -2,6 +2,7 @@
 
 Free, ready-to-use AI resources for ecommerce operators: Meta ads, creative, media buying and Shopify.
 
+- [5 Claude Skills for Finding Your Next Meta Ad Angle](./5-claude-skills-for-finding-your-next-meta-ad-angle.md)
 - [Morning: 7 Claude Scheduled Tasks for D2C Operators](./morning-7-claude-scheduled-tasks-for-d2c-operators.md)
 - [Claude Meta Creative Partner: The Complete Ecommerce Skill Pack](./claude-meta-creative-partner-the-complete-ecommerce-skill-pack.md)
 - [Creative + Meta Media Buying Agent: The Complete Setup Guide](./creative-meta-media-buying-agent-the-complete-setup-guide.md)
