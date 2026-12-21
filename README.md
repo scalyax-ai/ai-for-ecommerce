@@ -2,6 +2,7 @@
 
 Free, ready-to-use AI resources for ecommerce operators: Meta ads, creative, media buying and Shopify.
 
+- [Claude Code Static Ad Workflow for Ecommerce](./claude-code-static-ad-workflow-for-ecommerce.md)
 - [The Free Meta Ads Setup for Claude: Audit, Competitor Spy, Winning Angles](./the-free-meta-ads-setup-for-claude-audit-competitor-spy-winning-angles.md)
 - [Muse for Meta Ads: Connection Prompt and Ecommerce Setup](./muse-for-meta-ads-connection-prompt-and-ecommerce-setup.md)
 - [The Claymation Ecommerce Ad Workflow](./the-claymation-ecommerce-ad-workflow.md)
@@ -32,7 +33,6 @@ Free, ready-to-use AI resources for ecommerce operators: Meta ads, creative, med
 - [Muse for Meta Ads: One Goal Brief, Seven Prompts, One Setup Guide](./muse-for-meta-ads-one-goal-brief-seven-prompts-one-setup-guide.md)
 - [The Claymation Ad Skill: One Prompt to an 11-Scene Production Pack](./the-claymation-ad-skill-one-prompt-to-an-11-scene-production-pack.md)
 - [One URL to 10 Meta Ad Concepts: The Claude Code Strategy Skill](./one-url-to-10-meta-ad-concepts-the-claude-code-strategy-skill.md)
-- [Claude Code Static Ad Workflow for Ecommerce](./claude-code-static-ad-workflow-for-ecommerce.md)
 - [GPT-6 Astra + GPT-Image-2.5: The Ecommerce Static Ad Workflow](./gpt-6-astra-gpt-image-2-5-the-ecommerce-static-ad-workflow.md)
 - [One Product URL to Five Meta Ads: The Claude Workflow](./one-product-url-to-five-meta-ads-the-claude-workflow.md)
 - [Claude Meta Ads Engine: 1 Router + 8 Ready-to-Save Agents](./claude-meta-ads-engine-1-router-8-ready-to-save-agents.md)
