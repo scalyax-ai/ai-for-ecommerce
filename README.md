@@ -2,6 +2,7 @@
 
 Free, ready-to-use AI resources for ecommerce operators: Meta ads, creative, media buying and Shopify.
 
+- [Black Friday Meta Campaign Setup: One CBO, Three Ad Sets](./black-friday-meta-campaign-setup-one-cbo-three-ad-sets.md)
 - [BUYERS: Build a 1,000 AI Buyer Panel for Meta Ads](./buyers-build-a-1-000-ai-buyer-panel-for-meta-ads.md)
 - [The Claude Drama Ad Playbook for Ecommerce](./the-claude-drama-ad-playbook-for-ecommerce.md)
 - [The One-Chat Ecommerce Ad Agency: 4 Prompts, 6 Jobs, 20 Ads](./the-one-chat-ecommerce-ad-agency-4-prompts-6-jobs-20-ads.md)
@@ -21,7 +22,6 @@ Free, ready-to-use AI resources for ecommerce operators: Meta ads, creative, med
 - [Meta Ad Library to Finished Ads: The Setup, Prompts and Weekly Automation](./meta-ad-library-to-finished-ads-the-setup-prompts-and-weekly-automatio.md)
 - [One Product Photo, 10 Static Ad Formats: The Ecommerce Playbook](./one-product-photo-10-static-ad-formats-the-ecommerce-playbook.md)
 - [GLOSS: The Beauty Video Ad Workflow and Prompt Pack](./gloss-the-beauty-video-ad-workflow-and-prompt-pack.md)
-- [Black Friday Meta Campaign Setup: One CBO, Three Ad Sets](./black-friday-meta-campaign-setup-one-cbo-three-ad-sets.md)
 - [The Claude Ad Creative Strategist: Free Setup, Prompts, Hooks and Testing Playbook](./the-claude-ad-creative-strategist-free-setup-prompts-hooks-and-testing.md)
 - [Creative Brain: 8 Claude Skills for Ecommerce Ads](./creative-brain-8-claude-skills-for-ecommerce-ads.md)
 - [The Complete Guide to Using Claude for Paid Marketing: 2026 Edition](./the-complete-guide-to-using-claude-for-paid-marketing-2026-edition.md)
