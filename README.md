@@ -2,6 +2,7 @@
 
 Free, ready-to-use AI resources for ecommerce operators: Meta ads, creative, media buying and Shopify.
 
+- [The Visual Meta Ads Audit Guide: 8 Workflows With Exact Prompts](./the-visual-meta-ads-audit-guide-8-workflows-with-exact-prompts.md)
 - [Black Friday Meta Campaign Setup: One CBO, Three Ad Sets](./black-friday-meta-campaign-setup-one-cbo-three-ad-sets.md)
 - [BUYERS: Build a 1,000 AI Buyer Panel for Meta Ads](./buyers-build-a-1-000-ai-buyer-panel-for-meta-ads.md)
 - [The 40-Format Ecommerce Static Ad Pack](./the-40-format-ecommerce-static-ad-pack.md)
@@ -32,7 +33,6 @@ Free, ready-to-use AI resources for ecommerce operators: Meta ads, creative, med
 - [The Astra Hook-First Prompting Guide for Ecommerce Meta Ads](./the-astra-hook-first-prompting-guide-for-ecommerce-meta-ads.md)
 - [LOOP: Claude + Meta Ads MCP Setup and 12-Ad Creative System](./loop-claude-meta-ads-mcp-setup-and-12-ad-creative-system.md)
 - [The Ecommerce AI Ad Workflow: Claude + GPT Image 2 + Seedance 2.0 + Meta Ads MCP](./the-ecommerce-ai-ad-workflow-claude-gpt-image-2-seedance-2-0-meta-ads-.md)
-- [The Visual Meta Ads Audit Guide: 8 Workflows With Exact Prompts](./the-visual-meta-ads-audit-guide-8-workflows-with-exact-prompts.md)
 - [GPT-6 Astra + GPT-Image-2.5: The Ecommerce Static Ad Workflow](./gpt-6-astra-gpt-image-2-5-the-ecommerce-static-ad-workflow.md)
 - [One Product URL to Five Meta Ads: The Claude Workflow](./one-product-url-to-five-meta-ads-the-claude-workflow.md)
 - [Claude Meta Ads Engine: 1 Router + 8 Ready-to-Save Agents](./claude-meta-ads-engine-1-router-8-ready-to-save-agents.md)
