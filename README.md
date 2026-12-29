@@ -2,10 +2,10 @@
 
 Free, ready-to-use AI resources for ecommerce operators: Meta ads, creative, media buying and Shopify.
 
+- [The 40-Format Ecommerce Static Ad Pack](./the-40-format-ecommerce-static-ad-pack.md)
 - [The Visual Meta Ads Audit Guide: 8 Workflows With Exact Prompts](./the-visual-meta-ads-audit-guide-8-workflows-with-exact-prompts.md)
 - [Black Friday Meta Campaign Setup: One CBO, Three Ad Sets](./black-friday-meta-campaign-setup-one-cbo-three-ad-sets.md)
 - [BUYERS: Build a 1,000 AI Buyer Panel for Meta Ads](./buyers-build-a-1-000-ai-buyer-panel-for-meta-ads.md)
-- [The 40-Format Ecommerce Static Ad Pack](./the-40-format-ecommerce-static-ad-pack.md)
 - [The Claude Drama Ad Playbook for Ecommerce](./the-claude-drama-ad-playbook-for-ecommerce.md)
 - [The One-Chat Ecommerce Ad Agency: 4 Prompts, 6 Jobs, 20 Ads](./the-one-chat-ecommerce-ad-agency-4-prompts-6-jobs-20-ads.md)
 - [Ad Creative Agent: The Free Claude Setup for Ecommerce Meta Ads](./ad-creative-agent-the-free-claude-setup-for-ecommerce-meta-ads.md)
