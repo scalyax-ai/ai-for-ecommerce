@@ -2,6 +2,7 @@
 
 Free, ready-to-use AI resources for ecommerce operators: Meta ads, creative, media buying and Shopify.
 
+- [Winner Ad Brain: The Ecommerce Meta Ads Playbook](./winner-ad-brain-the-ecommerce-meta-ads-playbook.md)
 - [AI for Paid Traffic: 40 Claude Skills Across 8 Stages](./ai-for-paid-traffic-40-claude-skills-across-8-stages.md)
 - [The 40-Format Ecommerce Static Ad Pack](./the-40-format-ecommerce-static-ad-pack.md)
 - [The Visual Meta Ads Audit Guide: 8 Workflows With Exact Prompts](./the-visual-meta-ads-audit-guide-8-workflows-with-exact-prompts.md)
@@ -28,7 +29,6 @@ Free, ready-to-use AI resources for ecommerce operators: Meta ads, creative, med
 - [The Claude Ad Creative Strategist: Free Setup, Prompts, Hooks and Testing Playbook](./the-claude-ad-creative-strategist-free-setup-prompts-hooks-and-testing.md)
 - [Creative Brain: 8 Claude Skills for Ecommerce Ads](./creative-brain-8-claude-skills-for-ecommerce-ads.md)
 - [The Complete Guide to Using Claude for Paid Marketing: 2026 Edition](./the-complete-guide-to-using-claude-for-paid-marketing-2026-edition.md)
-- [Winner Ad Brain: The Ecommerce Meta Ads Playbook](./winner-ad-brain-the-ecommerce-meta-ads-playbook.md)
 - [Build Your Meta Ads HQ in Claude: 8 Views, One Workspace](./build-your-meta-ads-hq-in-claude-8-views-one-workspace.md)
 - [The Astra Hook-First Prompting Guide for Ecommerce Meta Ads](./the-astra-hook-first-prompting-guide-for-ecommerce-meta-ads.md)
 - [LOOP: Claude + Meta Ads MCP Setup and 12-Ad Creative System](./loop-claude-meta-ads-mcp-setup-and-12-ad-creative-system.md)
